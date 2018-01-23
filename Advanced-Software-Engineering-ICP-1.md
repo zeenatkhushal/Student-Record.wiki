@@ -1,8 +1,8 @@
-# In Class Programming – 1 
-#Due Date: 24-01-2018 
-#Authors
-@Zeenat Tariq
-@Sayed Khushal Shah
+# In Class Programming – 1 <br />
+#Due Date: 24-01-2018 <br />
+#Authors<br />
+@Zeenat Tariq<br />
+@Sayed Khushal Shah<br />
 
 ## GITHUB Desktop
 Github is a platform to bring distributed work together where members of team can work on the same project together from different location. Using Github we create repositories as private or public for uploading projects and can have access control over it. <br />
