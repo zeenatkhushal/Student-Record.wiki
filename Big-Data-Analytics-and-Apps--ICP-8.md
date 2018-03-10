@@ -4,10 +4,10 @@
 # @Authors: Sayed Khushal Shah & Zeenat Tariq<br>
 ## Code URL: [Source Code](https://github.com/zeenatkhushal/Student-Record/tree/master/Semester%201/CS5542-Big%20Data%20Analytics/ICP-8/Source)<br>
 ### Objectives <br>
-The main objective of ICP-8 was to write a tensor flow program for the following task. 
+The main objective of ICP-8 was to write a tensor flow program for the following task. <br>
 1.Implement Softmax Classification for MNIST Dataset and report its accuracy. Show the tensor board for the task. <br>
 2.Compare the logistic and Softmax Regression. <br>
-3.Explain placeholders and feed_dict. 
+3.Explain placeholders and feed_dict. <br>
 ### Features <br>
 Pycharm, Tensorflow, Tensorboard <br>
 ### Steps <br>
