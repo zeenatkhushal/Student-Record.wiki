@@ -16,17 +16,11 @@ The below is screenshot of code snippet for Search HTML Webpage, web browser GUI
 ![Search Code Snippet](https://github.com/zeenatkhushal/Student-Record/blob/master/Semester%201/CS5551-Advance%20Software%20Engineering/ICP%209/Documentation/Code_Search.jpg)
 <br><br>
 ![Search GUI](https://github.com/zeenatkhushal/Student-Record/blob/master/Semester%201/CS5551-Advance%20Software%20Engineering/ICP%209/Documentation/search_code.jpg)<br><br>
-
-![Displayed Result](https://github.com/zeenatkhushal/Student-Record/blob/master/Semester%201/CS5551-Advance%20Software%20Engineering/ICP%209/Documentation/display_result.jpg)
-
-<br><br>
-
+![Displayed Result](https://github.com/zeenatkhushal/Student-Record/blob/master/Semester%201/CS5551-Advance%20Software%20Engineering/ICP%209/Documentation/display_result.jpg)<br><br>
 The below screenshot is the code snippet for Mong.js file from where data is inserted to the database and the Mlab web display to show data was inserted successfully<br><br>
 ![Data Insertion](https://github.com/zeenatkhushal/Student-Record/blob/master/Semester%201/CS5551-Advance%20Software%20Engineering/ICP%209/Documentation/source_code_mongo.jpg)<br><br>
-
 ![Record Inserted](https://github.com/zeenatkhushal/Student-Record/blob/master/Semester%201/CS5551-Advance%20Software%20Engineering/ICP%209/Documentation/record_inserted_success.jpg)
-
-<br><br>
+<br>
 ### Configuration <br>
 Npm was installed to run the web service. By running the index.html file it runs the html file in web browser using localhost as a server<br>
 ### Limitation	
