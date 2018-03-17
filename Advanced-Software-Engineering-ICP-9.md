@@ -10,9 +10,9 @@ The main objectives of ICP 9 were: <br>
 ### Features <br>
 NodeJs, HTML, MongoDb<br>
 ### Steps <br>
-Initially we created a user account on MLab.com which is a mongo DB platform to get access of the available features. We create a database to start using our application, for the purpose of storing data in mongoDb we need to create collection and assign a new user to it. The user created on name ZeenatKhushal will be able to post data from html forms to mongo DB and fetch data from mongo DB. After setting up all appropriate paths and configuring the database path, database name, Collection and user. We create a web form in which search can be performed by phone number. When search is performed it returns the full result of the userID who have the phone number that was searched for<br>
+Initially we created a user account on MLab.com which is a mongo DB platform to get access of the available features. We created a database to start using our application, for the purpose of storing data in MongoDb we created collection and assigned a new user to it. The user created on name ZeenatKhushal is able to post data from html forms to Mongo DB and fetch data from Mongo DB. After setting up all appropriate paths and configuring the database path, database name, collection and user, we create a web form in which search can be performed by phone number. When search is performed it returns the full result of the userID who have the phone number that was searched. <br>
 #### Code Snippets & Results: <br>
-The below is screenshot of code snippet for Search HTML webpage its , web browser GUI display interface and displayed result that was fetched from the database. <br><br>
+The below is screenshot of code snippet for Search HTML Webpage, web browser GUI display interface and displayed result that was fetched from the database. <br><br>
 ![Search Code Snippet](https://github.com/zeenatkhushal/Student-Record/blob/master/Semester%201/CS5551-Advance%20Software%20Engineering/ICP%209/Documentation/Code_Search.jpg)
 <br><br>
 ![Search GUI](https://github.com/zeenatkhushal/Student-Record/blob/master/Semester%201/CS5551-Advance%20Software%20Engineering/ICP%209/Documentation/search_code.jpg)<br><br>
@@ -21,7 +21,7 @@ The below is screenshot of code snippet for Search HTML webpage its , web browse
 
 <br><br>
 
-The below screenshot is the code snippet for Mong.js file from where data is inserted to the database. And the Mlab web display to show data was inserted successfully<br><br>
+The below screenshot is the code snippet for Mong.js file from where data is inserted to the database and the Mlab web display to show data was inserted successfully<br><br>
 ![Data Insertion](https://github.com/zeenatkhushal/Student-Record/blob/master/Semester%201/CS5551-Advance%20Software%20Engineering/ICP%209/Documentation/source_code_mongo.jpg)<br><br>
 
 ![Record Inserted](https://github.com/zeenatkhushal/Student-Record/blob/master/Semester%201/CS5551-Advance%20Software%20Engineering/ICP%209/Documentation/record_inserted_success.jpg)
