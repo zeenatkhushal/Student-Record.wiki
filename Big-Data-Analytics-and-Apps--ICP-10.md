@@ -1,12 +1,12 @@
 # In Class Programming 10 <br>
 ## Inception Model <br>
 ## @Authors: Sayed Khushal Shah & Zeenat Tariq <br>
-Code URL: <br>
+Code URL:[Source Code](https://github.com/zeenatkhushal/Student-Record/tree/master/Semester%201/CS5542-Big%20Data%20Analytics/ICP%2010/source) <br>
 ### Objectives <br>
 The main objectives of ICP 10 were: <br>
-1.	Train the given dataset(given in source code) for 100 iterations using the inception model 
-2.	Report accuracy. 
-3.	Provide TensorBoard visualizations for Training, weights, loss etc. and validation.
+1. Train the given dataset(given in source code) for 100 iterations using the inception model 
+2. Report accuracy. 
+3. Provide TensorBoard visualizations for Training, weights, loss etc. and validation.
 
 ### Features <br>
 Inception Model, Python, Tensorboard <br>
@@ -39,7 +39,6 @@ The below image is the screen shot for tensor board results of cross entropy<br>
 The below image is the screen shot for tensor board results of accuracy<br>
 ![Accuracy](https://github.com/zeenatkhushal/Student-Record/blob/master/Semester%201/CS5542-Big%20Data%20Analytics/ICP%2010/Documentation/tensorboard_accuracy.jpg)
 <br><br>
-
 ### Configuration <br>
 Inception Model was downloaded, Iteration was increased to 1000 increments, and Accuracy was reported <br>
 ### Limitation	
